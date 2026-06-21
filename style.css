@@ -1,0 +1,38 @@
+.blue{
+    background-color: blue;
+    
+}
+img{
+    width: 50px;
+    margin-top: 15px;
+}
+h3{
+    font-size: large;
+    color: rgb(189, 170, 29);
+    
+}
+.d1{
+    display: flex;
+    padding: 4px;
+    gap: 10px;
+}
+body{
+    text-align: center;
+    box-sizing: border-box;
+}
+button{
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: large;
+}
+.green{
+    background-color: green;
+}
+.purple{
+    background-color: purple;
+}
+.red{
+    background-color: red;
+}
